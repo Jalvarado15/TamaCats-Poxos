@@ -1,0 +1,5 @@
+cat << 'EOF' > .gitignore
+.pio/
+.DS_Store
+**/.DS_Store
+EOF
